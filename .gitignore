@@ -1,0 +1,10 @@
+*.kicad_prl
+fp-info-cache
+*-backups/
+~*.lck
+*.lck
+_autosave-*
+fabrication/
+production/
+*.gbr
+*.drl
